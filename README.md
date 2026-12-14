@@ -1,2 +1,4 @@
 This is a preparation project that i am starting to atleast try and learn something before the actual classes begin on january 11 since i unerstand that the time to learn all that technology stack is not enough i'll just grasp the context and i want to undertand software engineering well.
-THE cirriculum outline is already avaliable the plan is to get to know the basic before we commence the actual learning
+THE cirriculum outline is already avaliable the plan is to get to know the basic before we commence the actual learning 
+
+Need start reading the documentation of these tech stack languages that we are going to learn been a minute since i have pushed this project forward by tomorrow i will start doing ths and keep polshing ,y git and github skills 
